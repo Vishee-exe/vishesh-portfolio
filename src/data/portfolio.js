@@ -654,7 +654,7 @@ export const seo = {
   keywords:
     'Vishesh Mani Tripathi, VISHESH.exe, Full Stack Developer, Flutter Developer, KIIT University, React, Node.js, Portfolio',
   author: personalInfo.fullName,
-  ogImage: `${SITE_URL}/images/og-image.png`,
+  ogImage: `${SITE_URL}/images/og-image-v2.jpg`,
 }
 
 /**
@@ -675,7 +675,7 @@ export const assets = {
     fallbackText: 'CV PENDING',
   },
   ogImage: {
-    path: '/images/og-image.png',
+    path: '/images/og-image-v2.jpg',
     available: true,
   },
   favicon: {

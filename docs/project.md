@@ -1334,3 +1334,20 @@
 
 - **Original User Prompt (Redacted if applicable):**
   > The GitHub repository has been created. Repository URL: https://github.com/Vishee-exe/vishesh-portfolio.git Proceed with the initial Git commit and push. ... Do not modify the website UI. Do not deploy to Vercel yet. Do not modify DNS.
+
+
+---
+
+## PROMPT-031
+
+- **Date & Time (IST):** 2026-12-26 18:55:00 IST
+- **Current Phase:** Post-Release Fix — WhatsApp Open Graph Preview Optimization
+- **Objective:**
+  Optimize `public/images/og-image.png` (`690,682` bytes) to `public/images/og-image-v2.jpg` (`< 250 KB`, `1200x630`), update `og:image`, `og:image:type` (`image/jpeg`), and `twitter:image` to `https://visheshtripathi.in/images/og-image-v2.jpg`, run lint & production build, and commit/push to `main`.
+
+- **Original User Prompt (Redacted if applicable):**
+  > Fix the WhatsApp Open Graph link preview issue. 1. Optimize public/images/og-image.png using Sharp. 2. Generate og-image-v2.jpg under 250 KB. ... 9. Commit and push the changes to main.
+
+- **Results:**
+  - Generated `Portfolio/public/images/og-image-v2.jpg` (`1200x630`, `97,746` bytes / `~95.5 KB`, `mozjpeg` quality `86`, `85.8%` smaller than `og-image.png`).
+  - Updated `Portfolio/index.html` (`og:image`, `og:image:type="image/jpeg"`, `twitter:image`) and `Portfolio/src/data/portfolio.js` (`seo.ogImage`, `assets.ogImage.path`).
