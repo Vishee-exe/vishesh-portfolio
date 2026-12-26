@@ -1,0 +1,24 @@
+@theme {
+  /* Verified Neo-Brutalist Color Palette */
+  --color-neo-white: #FFFDF5;
+  --color-neo-black: #121212;
+  --color-neo-yellow: #FBFF48;
+  --color-neo-green: #33FF57;
+  --color-neo-pink: #FF70A6;
+  --color-neo-blue: #3B82F6;
+  --color-neo-purple: #A855F7;
+  --color-neo-orange: #FF9F1C;
+  --color-neo-red: #FF2A2A;
+  --color-neo-grid-light: #e5e5e5;
+  --color-neo-grid-dark: #333333;
+
+  /* Typography */
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Hard Offset Shadows (0px blur) */
+  --shadow-hard-sm: 2px 2px 0px 0px #000000;
+  --shadow-hard: 4px 4px 0px 0px #000000;
+  --shadow-hard-lg: 8px 8px 0px 0px #000000;
+  --shadow-hard-xl: 12px 12px 0px 0px #000000;
+}

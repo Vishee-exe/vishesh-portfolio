@@ -1,0 +1,31 @@
+/* Reference Light Dotted + Grid Pattern */
+.bg-neo-light-pattern {
+  background-color: var(--color-neo-white);
+  background-image:
+    radial-gradient(#000000 1px, transparent 1px),
+    linear-gradient(to right, var(--color-neo-grid-light) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-neo-grid-light) 1px, transparent 1px);
+  background-size: 40px 40px, 100px 100px, 100px 100px;
+}
+
+/* Reference Light Dotted-only Helper */
+.bg-neo-dots {
+  background-image: radial-gradient(#000000 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Reference Light Grid-only Helper */
+.bg-neo-grid-light {
+  background-image:
+    linear-gradient(to right, var(--color-neo-grid-light) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-neo-grid-light) 1px, transparent 1px);
+  background-size: 100px 100px;
+}
+
+/* Reference Dark Section 40px Grid */
+.bg-neo-dark-grid {
+  background-image:
+    linear-gradient(var(--color-neo-grid-dark) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-neo-grid-dark) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
